@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto'
 import { vibeGroupName } from './config.mjs'
 
 const EMPTY_INPUT = 'Continue the task from the latest tool results above.'
-const MAX_REPLAY_BYTES = 1024 * 1024
+const MAX_REPLAY_BYTES = 8 * 1024 * 1024
 
 export function decodeBody(body) {
   if (body === undefined || body === null) return ''
